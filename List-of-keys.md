@@ -1,12 +1,12 @@
 # PlaceholderAPI  
 
 
-## default placeholder:
-%gs_<statistic key>-top-<name / value / uuid>-<number>%
+**default placeholder:**
+`%gs_<statistic key>-top-<name / value / uuid>-<number>%`
 
-## Example:
-%gs_TOTAL_WORLD_TIME_SUM-top-name-1% | Morelaid
-%gs_TOTAL_WORLD_TIME_SUM-top-value-1% | 1d 12h 35m
+**Example:**
+`%gs_TOTAL_WORLD_TIME_SUM-top-name-1% | Morelaid`
+`%gs_TOTAL_WORLD_TIME_SUM-top-value-1% | 1d 12h 35m`
   
   
   
