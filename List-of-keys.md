@@ -12,7 +12,7 @@
   
   
   
-# List of keys
+# statistic key
 
 * ACACIA_BOAT_BREAK_ITEM
 * ACACIA_BOAT_CRAFT_ITEM
