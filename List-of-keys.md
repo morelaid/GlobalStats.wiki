@@ -7790,3 +7790,8 @@
    
 ### UltimateVotes  
 * MONTHVOTES_UVOTES
+  
+  
+  
+### Vault  
+* VAULT_ECO
