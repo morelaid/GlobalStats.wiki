@@ -2,8 +2,9 @@
 
 
 **default placeholder:**  
-  
-`%gs_<statistic key>-<top / player>-<name / value / uuid>-<number>%`
+`%gs_<statistic key>-top-<name / value / uuid>-<number>%`  
+`%gs_<statistic key>-player-<value / place>-<name>%`
+
 
 **Example:**  
   
